@@ -1,0 +1,98 @@
+/* ── Basic Reset ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ── Page Background ── */
+body {
+  background-color: #0a0e1a;
+  color: #e2e8f0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+/* ── Header ── */
+header {
+  background-color: #0f1628;
+  padding: 20px 30px;
+  border-bottom: 1px solid #1e2d4a;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  color: #f97316;
+}
+
+/* ── Main Content ── */
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* ── Detector Box ── */
+.detector-box {
+  background-color: #0f1628;
+  border: 1px solid #1e2d4a;
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.detector-box h2 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.detector-box p {
+  color: #64748b;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+/* ── Input Row ── */
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+input[type="text"] {
+  flex: 1;
+  background: #0a0e1a;
+  border: 1px solid #1e2d4a;
+  border-radius: 8px;
+  color: #e2e8f0;
+  font-size: 0.9rem;
+  padding: 12px 16px;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: #3b82f6;
+}
+
+button {
+  background-color: #f97316;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* ── Result Box ── */
+#urlResult {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 8px;
+  border-left: 4px solid #64748b;
+  background: #080c18;
+  display: none;
+}

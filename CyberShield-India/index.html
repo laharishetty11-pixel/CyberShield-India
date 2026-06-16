@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CyberShield India</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>CyberShield India</h1>
+  </header>
+
+  <main>
+
+  <section class="detector-box">
+    <h2>Phishing URL Detector</h2>
+    <p>Enter a suspicious URL to check if it is safe or dangerous.</p>
+
+    <div class="input-row">
+      <input type="text" id="urlInput" placeholder="Paste URL here... e.g. http://sbi-kyc.xyz" />
+      <button onclick="analyzeURL()">Scan</button>
+    </div>
+
+    <div id="urlResult"></div>
+  </section>
+
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
